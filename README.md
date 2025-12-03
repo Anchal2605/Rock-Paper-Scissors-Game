@@ -1,1 +1,1 @@
-# Rock-Paper-Scoissor-Game
+# Rock-Paper-Scissors-Game
